@@ -585,9 +585,3 @@ mvn test
 - [ ] Перенести расчёт рекомендаций на уровень SQL-запросов.
 - [ ] Добавить Maven Wrapper.
 - [ ] Подключить документацию API в формате OpenAPI.
-
-## Автор
-
-**Ni-ki-ta-ta**
-
-[GitHub](https://github.com/Ni-ki-ta-ta)
